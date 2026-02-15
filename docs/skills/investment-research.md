@@ -144,7 +144,7 @@ Claude will parse the CSV, fetch current prices, calculate drift, and give you a
 ```
 📊 Morning Briefing — Feb 15, 2026
 
-Portfolio Value: $487,230 (+0.8% today)
+Portfolio Value: $312,450 (+0.8% today)
 
 Top Movers:
   NVDA  +2.4%  ($142.50)

@@ -70,13 +70,13 @@ Your morning briefing notification will look like:
 ```
 📊 Morning Briefing — Feb 15
 
-Portfolio: $487,230 (+0.8%)
+Portfolio: $312,450 (+0.8%)
 Top: NVDA +2.4%, GOOGL +1.1%
 ⚠️ AI/Tech drift: 24.2% (target 22%)
 
 Email: Auto-archived 8, Flagged 2 for review:
   - Tax doc from Fidelity (1099)
-  - School event from Gateway Montessori
+  - School event from Riverside Academy
 ```
 
 ## Set Up Automated Backups

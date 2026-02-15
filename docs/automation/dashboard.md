@@ -85,7 +85,7 @@ After it starts, open `http://localhost:8501` in your browser. You should see a 
 Dashboard running at http://localhost:8501
 
   📊 Quick Stats:
-  ├── Portfolio: $487,230 (+0.8% today)
+  ├── Portfolio: $312,450 (+0.8% today)
   ├── Email: 12 triaged today, 3 flagged
   ├── Rental: $2,500 rent received this month
   ├── Tasks: 5 due this week
