@@ -1,0 +1,76 @@
+site_name: Build Your Own AI Personal Assistant
+site_description: A complete guide for building a personal AI assistant with Claude Code — no engineering experience required.
+site_url: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.tabs.link
+    - search.suggest
+    - search.highlight
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Prerequisites: getting-started/prerequisites.md
+    - "Phase 1: Your First Conversation": getting-started/first-conversation.md
+  - Skills:
+    - "Phase 2a: Email Triage": skills/email-triage.md
+    - "Phase 2b: Reminders": skills/reminders.md
+    - "Phase 2c: Document Management": skills/document-management.md
+    - "Phase 3a: Investment Research": skills/investment-research.md
+    - "Phase 3b: Tax Advisor": skills/tax-advisor.md
+    - "Phase 4: Rental Property": skills/rental-property.md
+  - Automation:
+    - "Phase 5: Dashboard": automation/dashboard.md
+    - "Phase 6: Scheduling": automation/scheduling.md
+  - Advanced:
+    - "Phase 7: Advanced Features": advanced/voice-commands.md
+  - Reference:
+    - Quick Reference: reference/quick-reference.md
+    - Customization & Complexity: reference/customization.md
+    - Hardware Options: reference/hardware.md
+    - Cost Breakdown: reference/costs.md
+    - Troubleshooting: reference/troubleshooting.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - tables
+  - attr_list
+  - md_in_html
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com
